@@ -1,0 +1,17 @@
+# Environment variables - NEVER commit these
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+
+# Node
+node_modules/
+dist/
+
+# macOS
+.DS_Store
